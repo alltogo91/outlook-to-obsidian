@@ -76,7 +76,17 @@ mkdir -p ~/Mail-Drop
 
 > Tip: drag this folder into the Finder sidebar for quick access.
 
-### 4. Set up the Automator Folder Action
+### 4. Install the Automator Folder Action
+
+A pre-built workflow is included in the repo.
+
+**Option A — Install from repo (easiest):**
+
+1. Double-click `Mail to Obsidian.workflow` in Finder
+2. macOS will ask to install it — confirm
+3. Open **Automator** → **Folder Actions Setup** and make sure it is attached to `~/Mail-Drop`
+
+**Option B — Build manually:**
 
 1. Open **Automator** (`Cmd+Space` → "Automator")
 2. Choose **New Document** → **Folder Action**
